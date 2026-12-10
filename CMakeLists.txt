@@ -12,6 +12,7 @@ qt_add_executable(EncryptedPasswordManagerApplication
     mainwindow.h
     mainwindow.ui
     passwordManager.cpp
+    passwordModel.cpp
 )
 
 target_link_libraries(EncryptedPasswordManagerApplication
